@@ -1,11 +1,11 @@
 storage/
-backups/
 logs/
-
-*.pyc
 __pycache__/
-
+*.pyc
 .env
-
+.env.local
 *.swp
-*.tmp
+*.bak
+*.save
+*.crt
+*.pem
