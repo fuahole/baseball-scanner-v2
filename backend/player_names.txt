@@ -1,0 +1,979 @@
+Shohei Ohtani
+Aaron Judge
+Mike Trout
+Mookie Betts
+Ronald Acuna Jr
+Juan Soto
+Fernando Tatis Jr
+Vladimir Guerrero Jr
+Bo Bichette
+Bryce Harper
+Freddie Freeman
+Corey Seager
+Francisco Lindor
+Pete Alonso
+Julio Rodriguez
+Bobby Witt Jr
+Gunnar Henderson
+Adley Rutschman
+Elly De La Cruz
+Corbin Carroll
+Paul Skenes
+Jackson Holliday
+Wyatt Langford
+Jackson Chourio
+Yoshinobu Yamamoto
+Kodai Senga
+Masataka Yoshida
+Yu Darvish
+Seiya Suzuki
+Ichiro Suzuki
+Hideki Matsui
+Clayton Kershaw
+Max Scherzer
+Justin Verlander
+Jacob deGrom
+Gerrit Cole
+Zack Wheeler
+Chris Sale
+Tarik Skubal
+Blake Snell
+Spencer Strider
+Logan Gilbert
+George Kirby
+Paul Goldschmidt
+Nolan Arenado
+Manny Machado
+Jose Ramirez
+Rafael Devers
+Alex Bregman
+Jose Altuve
+Carlos Correa
+Trea Turner
+Xander Bogaerts
+Dansby Swanson
+Matt Olson
+Austin Riley
+Ozzie Albies
+Kyle Tucker
+Yordan Alvarez
+Kyle Schwarber
+Cody Bellinger
+Christian Yelich
+Corbin Burnes
+Emmanuel Clase
+Felix Bautista
+Edwin Diaz
+Jarren Duran
+Cedric Mullins
+Anthony Volpe
+Jasson Dominguez
+Anthony Rizzo
+Giancarlo Stanton
+Jazz Chisholm Jr
+Oneil Cruz
+CJ Abrams
+CJ Stroud
+Buster Posey
+Yadier Molina
+Will Smith
+Salvador Perez
+Cal Raleigh
+Randy Arozarena
+Evan Carter
+Ezequiel Tovar
+Michael Harris II
+Spencer Torkelson
+Riley Greene
+Matt Chapman
+George Springer
+Kevin Gausman
+Nathan Eovaldi
+Walker Buehler
+Shane Bieber
+Luis Castillo
+Pablo Lopez
+Framber Valdez
+Hunter Greene
+Byron Buxton
+Ketel Marte
+Christian Walker
+Luis Robert Jr
+Tim Anderson
+Joey Votto
+Albert Pujols
+Miguel Cabrera
+Nolan Ryan
+Ken Griffey Jr
+Derek Jeter
+Mariano Rivera
+David Ortiz
+Cal Ripken Jr
+Tony Gwynn
+Rickey Henderson
+Barry Bonds
+Mark McGwire
+Sammy Sosa
+Chipper Jones
+Greg Maddux
+Tom Glavine
+John Smoltz
+Pedro Martinez
+Randy Johnson
+Trevor Story
+Matt McLain
+Christian Encarnacion-Strand
+Noelvi Marte
+Jordan Walker
+Masyn Winn
+Colton Cowser
+Heston Kjerstad
+Junior Caminero
+Jackson Merrill
+Pete Crow-Armstrong
+Lawrence Butler
+Brenton Doyle
+Spencer Steer
+Isaac Paredes
+Royce Lewis
+Cam Smith
+Dylan Crews
+James Wood
+Kumar Rocker
+Walker Jenkins
+Roman Anthony
+Marcelo Mayer
+Kyle Harrison
+Coby Mayo
+Colson Montgomery
+Drake Baldwin
+JJ Wetherholt
+Charlie Condon
+Travis Bazzana
+Nick Kurtz
+Chase Burns
+Max Clark
+Sebastian Walcott
+Leo De Vries
+Ethan Salas
+Samuel Basallo
+Roki Sasaki
+Munetaka Murakami
+Shugo Maki
+Kazuma Okamoto
+Masahiro Tanaka
+Kenta Maeda
+Hiroki Kuroda
+Daisuke Matsuzaka
+Tsuyoshi Shinjo
+Shinnosuke Abe
+Koji Uehara
+Tomoaki Kanemoto
+Hayato Sakamoto
+Seiji Uebayashi
+Teruaki Sato
+Roki Sasaki
+Ken Griffey Jr
+Derek Jeter
+Cal Ripken Jr
+Tony Gwynn
+Barry Bonds
+Mark McGwire
+Sammy Sosa
+Frank Thomas
+Greg Maddux
+Tom Glavine
+John Smoltz
+Chipper Jones
+Jeff Bagwell
+Craig Biggio
+Mike Piazza
+Ivan Rodriguez
+Randy Johnson
+Pedro Martinez
+Roger Clemens
+Nolan Ryan
+Mariano Rivera
+David Cone
+Andy Pettitte
+Bernie Williams
+Tino Martinez
+Paul ONeill
+Nomar Garciaparra
+Manny Ramirez
+Jim Thome
+Vladimir Guerrero
+Larry Walker
+Trevor Hoffman
+Curt Schilling
+Edgar Martinez
+Joey Belle
+Albert Belle
+Mo Vaughn
+Juan Gonzalez
+Jose Canseco
+Will Clark
+Ozzie Smith
+Kirby Puckett
+Roberto Alomar
+Carlos Delgado
+Gary Sheffield
+Andruw Jones
+Matsui
+Ichiro Suzuki
+Hideki Matsui
+Jose Fernandez
+Orelvis Martinez
+Cristian Javier
+Jackson Jobe
+Cade Horton
+Tink Hence
+Aidan Miller
+Brock Wilken
+Kevin Alcantara
+Jett Williams
+Kevin Parada
+Druw Jones
+Termarr Johnson
+Brady House
+Jace Jung
+Brooks Lee
+Rhett Lowder
+Carson Williams
+Dalton Rushing
+Andrew Painter
+Mick Abel
+Hurston Waldrep
+Cutter Coffey
+Wade Boggs
+Don Mattingly
+George Brett
+Reggie Jackson
+Hank Aaron
+Babe Ruth
+Lou Gehrig
+Mickey Mantle
+Willie Mays
+Joe DiMaggio
+Stan Musial
+Ernie Banks
+Sandy Koufax
+Nolan Arenado
+Brooks Robinson
+Carl Yastrzemski
+Johnny Bench
+Robin Yount
+Ryne Sandberg
+Dwight Gooden
+Bo Jackson
+Deion Sanders
+Jose Rijo
+Mark Grace
+Acuna
+Ohtani
+Yamamoto
+Ichiro
+Matsui
+De La Cruz
+Skenes
+Witt Jr
+Griffey
+Jeter
+Ripken
+Paul O'Neill
+Ronald Acuna
+Ronald Acuna Jr
+Elly De La Cruz
+De La Cruz
+Oneil Cruz
+Cruz
+Bobby Witt
+Bobby Witt Jr
+Witt Jr
+CJ Abrams
+Abrams
+Jasson Dominguez
+Dominguez
+Jackson Holliday
+Holliday
+Paul Skenes
+Skenes
+Roman Anthony
+Anthony
+Wyatt Langford
+Langford
+James Wood
+Wood
+Junior Caminero
+Caminero
+Jackson Chourio
+Chourio
+Marcelo Mayer
+Mayer
+Shohei Ohtani
+Ohtani
+Yoshinobu Yamamoto
+Yamamoto
+Kodai Senga
+Senga
+Masataka Yoshida
+Yoshida
+Ichiro
+Ichiro Suzuki
+Hideki Matsui
+Matsui
+Roki Sasaki
+Sasaki
+Munetaka Murakami
+Murakami
+Cal Ripken
+Cal Ripken Jr
+Ripken
+Ken Griffey
+Ken Griffey Jr
+Griffey
+Derek Jeter
+Jeter
+Barry Bonds
+Bonds
+Mark McGwire
+McGwire
+Sammy Sosa
+Sosa
+Frank Thomas
+Thomas
+Tony Gwynn
+Gwynn
+Greg Maddux
+Maddux
+Pedro Martinez
+Martinez
+Randy Johnson
+Johnson
+Mike Piazza
+Piazza
+Ivan Rodriguez
+Rodriguez
+Manny Ramirez
+Ramirez
+Nomar Garciaparra
+Garciaparra
+Bo Jackson
+Deion Sanders
+Don Mattingly
+Mattingly
+Wade Boggs
+Boggs
+George Brett
+Brett
+Kirby Puckett
+Puckett
+Robin Yount
+Yount
+Ryne Sandberg
+Sandberg
+Ozzie Smith
+Dwight Gooden
+Doc Gooden
+Albert Belle
+Mo Vaughn
+Juan Gonzalez
+Jose Canseco
+Gary Sheffield
+Andruw Jones
+Larry Walker
+Trevor Hoffman
+Edgar Martinez
+Gabriel Arias
+Nathan Eovaldi
+Vladimir Guerrero Jr.
+Gavin Lux
+Adley Rutschman
+Adael Amador
+Ben Joyce
+Davis Schneider
+Luis Severino
+J.T. Realmuto
+Luis García Jr.
+Spencer Steer
+Isaac Paredes
+Robbie Ray
+Kyle Tucker
+Christian Encarnacion-Strand
+Alec Bohm
+Kyren Paris
+Blake Perkins
+Framber Valdez
+Brian Van Belle
+Hunter Greene
+Wyatt Langford
+Taijuan Walker
+Nick Raquet
+Luis Curvelo
+Drew Sommers
+Yandy Díaz
+Nick Allen
+Jack Dreyer
+Justin Wrobleski
+Xavier Edwards
+Jazz Chisholm Jr.
+Eric Wagaman
+Josh Naylor
+Raisel Iglesias
+Pete Alonso
+Eduarniel Núñez
+Anthony Santander
+Bryce Johnson
+Parker Meadows
+PJ Poulin
+Bryce Eldridge
+Andy Pages
+Justin Verlander
+Austin Martin
+Eduardo Rodriguez
+Cade Cavalli
+Jared Jones
+Luis Arraez
+Taylor Walls
+Shane Bieber
+Luis Robert Jr.
+Zack Gelof
+Trent Grisham
+Matt Wallner
+Chris Sale
+Kris Bryant
+Logan Allen
+Tyler O'Neill
+Graham Pauley
+Denzer Guzman
+Mitch Keller
+Nick Castellanos
+Jake Cronenworth
+Gleyber Torres
+Ranger Suárez
+Lars Nootbaar
+Ryan O'Hearn
+Kazuma Okamoto
+Tanner Gordon
+Michael Massey
+Eugenio Suárez
+Joe Boyle
+Jackson Chourio
+Sandy Alcantara
+Gerrit Cole
+Jake Burger
+Nick Loftin
+Chase Dollander
+Josh Hader
+George Springer
+Justin Dean
+Nick Yorke
+Aaron Nola
+Triston Casas
+Lourdes Gurriel Jr.
+Trevor McDonald
+Yordan Alvarez
+Jonathan Pintaro
+Brandon Nimmo
+J.P. Crawford
+Christian Koss
+Bo Bichette
+Joel Peguero
+Shane Baz
+Jesús Sánchez
+Tyler Wells
+Aaron Judge
+Luis Torrens
+Tyrone Taylor
+Alek Thomas
+Logan O'Hoppe
+Cole Ragans
+Jake Mangum
+Justin Steele
+Jake Irvin
+James Outman
+Oswaldo Cabrera
+George Kirby
+Jake Palisch
+Christian Walker
+Kyle Leahy
+Ryan Helsley
+James Wood
+Shohei Ohtani
+Connelly Early
+Miguel Rojas
+Munetaka Murakami
+Tanner Houck
+Ernie Clement
+Edwin Díaz
+Luis Castillo
+Pablo López
+Philip Abner
+Brandon Sproat
+Javier Assad
+Trevor Story
+Jameson Taillon
+Tommy Nance
+Lucas Erceg
+Ryan Walker
+Jung Hoo Lee
+Joey Ortiz
+Jonny DeLuca
+Kutter Crawford
+Austin Hedges
+Nick Fortes
+Dylan Cease
+Steven Kwan
+Daylen Lile
+Dansby Swanson
+Robert Hassell III
+Josh Simpson
+Moisés Ballesteros
+Ian Happ
+Marcus Semien
+Nolan Gorman
+Andrés Giménez
+Braxton Ashcraft
+Austin Wynns
+Jahmai Jones
+Joc Pederson
+Sal Frelick
+Luis Gil
+McCade Brown
+Liam Hicks
+Paul Goldschmidt
+Jack Winkler
+Cristian Javier
+Juan Soto
+Cody Bellinger
+Cody Laweryson
+Mitch Farris
+Brooks Lee
+Paul Gervase
+José Fermín
+Jordan Westburg
+Manny Machado
+Dillon Dingler
+Spencer Torkelson
+Gabriel Arias
+Nathan Eovaldi
+Vladimir Guerrero Jr.
+Gavin Lux
+Adley Rutschman
+Adael Amador
+Ben Joyce
+Davis Schneider
+Luis Severino
+J.T. Realmuto
+Luis García Jr.
+Spencer Steer
+Isaac Paredes
+Robbie Ray
+Kyle Tucker
+Julio Rodríguez
+Brayan Rocchio
+Brent Rooker
+Sal Stewart
+Cam Smith
+Kevin Alcántara
+Denzel Clarke
+Christian Encarnacion-Strand
+Alec Bohm
+Kyren Paris
+Blake Perkins
+Framber Valdez
+Brian Van Belle
+Hunter Greene
+Wyatt Langford
+Taijuan Walker
+Nick Raquet
+Luis Curvelo
+Drew Sommers
+Yandy Díaz
+Nick Allen
+Jack Dreyer
+Justin Wrobleski
+Xavier Edwards
+Jazz Chisholm Jr.
+Eric Wagaman
+Josh Naylor
+Raisel Iglesias
+Jordan Lawlar
+Hunter Barco
+Javier Sanoja
+Pete Alonso
+Eduarniel Núñez
+Anthony Santander
+Bryce Johnson
+Parker Meadows
+PJ Poulin
+Bryce Eldridge
+Tyler Black
+Jordan Beck
+Colton Cowser
+Elly De La Cruz
+Evan Carter
+Ceddanne Rafaela
+Andy Pages
+Justin Verlander
+Austin Martin
+Eduardo Rodriguez
+Cade Cavalli
+Jared Jones
+Luis Arraez
+Taylor Walls
+Shane Bieber
+Luis Robert Jr.
+Zack Gelof
+Trent Grisham
+Matt Wallner
+Chris Sale
+Kris Bryant
+Logan Allen
+Corbin Carroll
+Gunnar Henderson
+Bobby Witt Jr.
+Tyler O'Neill
+Graham Pauley
+Denzer Guzman
+Mitch Keller
+Nick Castellanos
+Jake Cronenworth
+Gleyber Torres
+Ranger Suárez
+Lars Nootbaar
+Ryan O'Hearn
+Kazuma Okamoto
+Tanner Gordon
+Michael Massey
+Eugenio Suárez
+Joe Boyle
+Jackson Chourio
+Sandy Alcantara
+Gerrit Cole
+Jake Burger
+Nick Loftin
+Chase Dollander
+Josh Hader
+George Springer
+Justin Dean
+Nick Yorke
+Lawrence Butler
+Matt McLain
+Nolan Schanuel
+Aaron Nola
+Triston Casas
+Lourdes Gurriel Jr.
+Trevor McDonald
+Yordan Alvarez
+Jonathan Pintaro
+Brandon Nimmo
+J.P. Crawford
+Christian Koss
+Bo Bichette
+Joel Peguero
+Shane Baz
+Jesús Sánchez
+Tyler Wells
+Aaron Judge
+Luis Torrens
+Tyrone Taylor
+Alek Thomas
+Logan O'Hoppe
+Cole Ragans
+Jake Mangum
+Justin Steele
+Jake Irvin
+James Outman
+Oswaldo Cabrera
+George Kirby
+Jake Palisch
+Christian Walker
+Kyle Leahy
+Ryan Helsley
+James Wood
+Shohei Ohtani
+Connelly Early
+Miguel Rojas
+Munetaka Murakami
+Tanner Houck
+Ernie Clement
+Edwin Díaz
+Luis Castillo
+Pablo López
+Philip Abner
+Brandon Sproat
+Javier Assad
+Trevor Story
+Jameson Taillon
+Tommy Nance
+Lucas Erceg
+Ryan Walker
+Jung Hoo Lee
+Joey Ortiz
+Jonny DeLuca
+Kutter Crawford
+Austin Hedges
+Nick Fortes
+Dylan Cease
+Steven Kwan
+Daylen Lile
+Dansby Swanson
+Robert Hassell III
+Josh Simpson
+Moisés Ballesteros
+Ian Happ
+Marcus Semien
+Nolan Gorman
+Andrés Giménez
+Braxton Ashcraft
+Austin Wynns
+Jahmai Jones
+Joc Pederson
+Sal Frelick
+Luis Gil
+McCade Brown
+Liam Hicks
+Paul Goldschmidt
+Jack Winkler
+Cristian Javier
+Juan Soto
+Cody Bellinger
+Cody Laweryson
+Mitch Farris
+Brooks Lee
+Paul Gervase
+José Fermín
+Jordan Westburg
+Manny Machado
+Tatsuya Imai
+Trey Yesavage
+Dillon Dingler
+Spencer Torkelson
+Gabriel Arias
+Nathan Eovaldi
+Vladimir Guerrero Jr.
+Gavin Lux
+Adley Rutschman
+Adael Amador
+Ben Joyce
+Davis Schneider
+Luis Severino
+J.T. Realmuto
+Luis García Jr.
+Spencer Steer
+Isaac Paredes
+Robbie Ray
+Kyle Tucker
+Julio Rodríguez
+Brayan Rocchio
+Brent Rooker
+Sal Stewart
+Cam Smith
+Kevin Alcántara
+Denzel Clarke
+Christian Encarnacion-Strand
+Alec Bohm
+Kyren Paris
+Blake Perkins
+Framber Valdez
+Brian Van Belle
+Hunter Greene
+Wyatt Langford
+Taijuan Walker
+Nick Raquet
+Luis Curvelo
+Drew Sommers
+Yandy Díaz
+Nick Allen
+Jack Dreyer
+Justin Wrobleski
+Xavier Edwards
+Jazz Chisholm Jr.
+Eric Wagaman
+Josh Naylor
+Raisel Iglesias
+Jordan Lawlar
+Hunter Barco
+Javier Sanoja
+Pete Alonso
+Eduarniel Núñez
+Anthony Santander
+Bryce Johnson
+Parker Meadows
+PJ Poulin
+Bryce Eldridge
+Mike Burrows
+Andy Pages
+Justin Verlander
+Austin Martin
+Eduardo Rodriguez
+Cade Cavalli
+Jared Jones
+Luis Arraez
+Taylor Walls
+Shane Bieber
+Luis Robert Jr.
+Zack Gelof
+Trent Grisham
+Matt Wallner
+Chris Sale
+Kris Bryant
+Logan Allen
+Tyler Locklear
+Randy Arozarena
+Ryan Feltner
+Tyler O'Neill
+Graham Pauley
+Denzer Guzman
+Mitch Keller
+Nick Castellanos
+Jake Cronenworth
+Gleyber Torres
+Ranger Suárez
+Lars Nootbaar
+Ryan O'Hearn
+Kazuma Okamoto
+Tanner Gordon
+Michael Massey
+Eugenio Suárez
+Joe Boyle
+Jackson Chourio
+Sandy Alcantara
+Gerrit Cole
+Jake Burger
+Nick Loftin
+Chase Dollander
+Josh Hader
+George Springer
+Justin Dean
+Nick Yorke
+Andrés Chaparro
+Aaron Nola
+Triston Casas
+Lourdes Gurriel Jr.
+Trevor McDonald
+Yordan Alvarez
+Jonathan Pintaro
+Brandon Nimmo
+J.P. Crawford
+Christian Koss
+Bo Bichette
+Joel Peguero
+Shane Baz
+Jesús Sánchez
+Tyler Wells
+Aaron Judge
+Luis Torrens
+Tyrone Taylor
+Alek Thomas
+Logan O'Hoppe
+Cole Ragans
+Jake Mangum
+Justin Steele
+Jake Irvin
+James Outman
+Oswaldo Cabrera
+George Kirby
+Jake Palisch
+Christian Walker
+Kyle Leahy
+Ryan Helsley
+James Wood
+Shohei Ohtani
+Connelly Early
+Miguel Rojas
+Munetaka Murakami
+Tanner Houck
+Ernie Clement
+Edwin Díaz
+Luis Castillo
+Pablo López
+Philip Abner
+Brandon Sproat
+Javier Assad
+Trevor Story
+Jameson Taillon
+Tommy Nance
+Lucas Erceg
+Ryan Walker
+Jung Hoo Lee
+Joey Ortiz
+Jonny DeLuca
+Kutter Crawford
+Austin Hedges
+Nick Fortes
+Dylan Cease
+Steven Kwan
+Daylen Lile
+Dansby Swanson
+Robert Hassell III
+Josh Simpson
+Moisés Ballesteros
+Ian Happ
+Marcus Semien
+Nolan Gorman
+Andrés Giménez
+Braxton Ashcraft
+Austin Wynns
+Jahmai Jones
+Joc Pederson
+Sal Frelick
+Luis Gil
+McCade Brown
+Liam Hicks
+Paul Goldschmidt
+Jack Winkler
+Cristian Javier
+Juan Soto
+Cody Bellinger
+Cody Laweryson
+Mitch Farris
+Brooks Lee
+Paul Gervase
+José Fermín
+Jordan Westburg
+Manny Machado
+Tatsuya Imai
+Trey Yesavage
+Murray
+Jose Corniell
+Nolan Hoffman
+Kodai Senga
+Petey Halpin
+Randy Vásquez
+Kyle Harrison
+JJ Bleday
+Yainer Diaz
+Reynaldo López
+Andre Granillo
+Steven Kwan
+Jorge Polanco
+Wilyer Abreu
+Darell Hernaiz
+Cam Sanders
+Carlos Correa
+Nathan Lukes
+Wenceel Pérez
+Dugan Darnell
+Quinn Priester
+Seiya Suzuki
+Carson Kelly
+Noelvi Marte
+Blas Castaño
+Kyle Isbel
+Cedric Mullins
+Joey Cantillo
+Drake Baldwin
+Luis Matos
+Tyler Anderson
+Connor Norby
+Andrew Hoffmann
+Bryan Reynolds
+Andre Pallante
+Jared Young
+Freddie Freeman
+Babe Ruth
+Lou Gehrig
+Jackie Robinson
+Roberto Clemente

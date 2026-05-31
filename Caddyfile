@@ -1,0 +1,22 @@
+:80 {
+
+    handle /upload* {
+        reverse_proxy backend:8000
+    }
+
+    handle /cards* {
+        reverse_proxy backend:8000
+    }
+
+    handle /stats* {
+        reverse_proxy backend:8000
+    }
+
+    handle /storage/* {
+        reverse_proxy backend:8000
+    }
+
+    handle {
+        reverse_proxy frontend:80
+    }
+}

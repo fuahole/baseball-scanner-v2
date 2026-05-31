@@ -1,0 +1,50 @@
+services:
+
+  caddy:
+    image: caddy:latest
+    restart: unless-stopped
+
+    ports:
+      - "80:80"
+      - "443:443"
+
+    volumes:
+      - ./caddy/Caddyfile:/etc/caddy/Caddyfile
+
+    depends_on:
+      - frontend
+      - backend
+
+  frontend:
+    build: ./frontend
+    restart: unless-stopped
+
+  backend:
+    build: ./backend
+    restart: unless-stopped
+
+    ports:
+      - "8000:8000"
+
+    volumes:
+      - ./backend:/app
+      - /mnt/macbackup/card-ai/storage:/storage
+
+  postgres:
+    image: postgres:16
+    restart: unless-stopped
+
+    environment:
+      POSTGRES_USER: baseball
+      POSTGRES_PASSWORD: baseball
+      POSTGRES_DB: baseballcards
+
+    ports:
+      - "5432:5432"
+
+    volumes:
+      - baseball-scanner-v2_postgres_data:/var/lib/postgresql/data
+
+volumes:
+  baseball-scanner-v2_postgres_data:
+    external: true
