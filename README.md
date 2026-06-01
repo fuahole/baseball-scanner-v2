@@ -22,7 +22,7 @@ Self-hosted baseball card scanner and catalog system.
 ## Installation
 
 ```bash
-git clone https://github.com/YOURNAME/baseball-scanner-v2.git
+git clone https://github.com/fuahole/baseball-scanner-v2.git
 cd baseball-scanner-v2
 chmod +x install.sh
 ./install.sh
